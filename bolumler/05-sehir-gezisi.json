@@ -1,0 +1,238 @@
+{
+  "kimlik": "05-sehir-gezisi",
+  "baslik": "Karamel'in Şehir Gezisi",
+  "kapak_yazi": "YEŞİLDE GEÇ",
+  "kapak_sahne": "sehir",
+  "kapak_nesneler": [
+    "otobus",
+    "araba"
+  ],
+  "aciklama": "Karamel ve arkadaşları otobüsle şehre gidiyor. Trafik ışıklarını, karşıdan karşıya geçmeyi ve taşıtları öğreniyor, günün sonunda parkta oynuyor.",
+  "etiketler": [
+    "trafik ışıkları şarkısı",
+    "otobüs şarkısı",
+    "taşıtlar şarkısı",
+    "trafik kuralları çocuk",
+    "araba şarkısı"
+  ],
+  "sarkilar": [
+    {
+      "ad": "Otobüs Geldi",
+      "bpm": 122,
+      "ton": "C major",
+      "sure": 80,
+      "tarz": "Turkish children's song, cheerful travel sing-along, ukulele, trumpet, claps, bouncy bass, light drums, simple catchy melody",
+      "bas": "karamel",
+      "ekip": [
+        "boncuk",
+        "pofi"
+      ],
+      "bolumler": [
+        {
+          "tur": "kita",
+          "sahne": "sehir",
+          "satirlar": [
+            "Bekliyoruz durakta",
+            "Otobüs geldi işte",
+            "Sırayla bindik, oturduk",
+            "Gidiyoruz gezmeye"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "sehir",
+          "satirlar": [
+            "Düt düt düt, yol verin",
+            "Otobüs yola çıktı",
+            "Düt düt düt, el sallayın",
+            "Camdan herkes baktı"
+          ]
+        },
+        {
+          "tur": "kita",
+          "sahne": "sehir",
+          "satirlar": [
+            "Şoför amca günaydın",
+            "Kemerimi bağladım",
+            "Sağa sola sallandık",
+            "Gülerek şarkı söyledik"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "sehir",
+          "satirlar": [
+            "Düt düt düt, yol verin",
+            "Otobüs yola çıktı",
+            "Düt düt düt, el sallayın",
+            "Camdan herkes baktı"
+          ]
+        }
+      ]
+    },
+    {
+      "ad": "Kırmızı Dur Yeşil Geç",
+      "bpm": 108,
+      "ton": "G major",
+      "sure": 84,
+      "tarz": "Turkish children's song, clear educational traffic song, acoustic guitar, xylophone, snare march, claps, friendly, simple catchy melody",
+      "bas": "boncuk",
+      "ekip": [
+        "karamel",
+        "pofi"
+      ],
+      "bolumler": [
+        {
+          "tur": "kita",
+          "sahne": "sehir",
+          "satirlar": [
+            "Kırmızı yandı, duralım",
+            "Sarı yandı, bakalım",
+            "Yeşil yandı, el ele",
+            "Karşıya yürüyelim"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "sehir",
+          "satirlar": [
+            "Kırmızı dur, yeşil geç",
+            "Bunu sakın unutma",
+            "Önce sola, sonra sağa",
+            "Bakmadan yola çıkma"
+          ]
+        },
+        {
+          "tur": "kita",
+          "sahne": "sehir",
+          "satirlar": [
+            "Yaya geçidi burada",
+            "Acele etme, yavaş ol",
+            "Büyüğünün elini tut",
+            "Önce bak, sonra açık yol"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "sehir",
+          "satirlar": [
+            "Kırmızı dur, yeşil geç",
+            "Bunu sakın unutma",
+            "Önce sola, sonra sağa",
+            "Bakmadan yola çıkma"
+          ]
+        }
+      ]
+    },
+    {
+      "ad": "Nereye Gidelim",
+      "bpm": 118,
+      "ton": "A major",
+      "sure": 82,
+      "tarz": "Turkish children's song, adventurous vehicles song, train rhythm drums, whistle, banjo, brass, happy, simple catchy melody",
+      "bas": "vakvak",
+      "ekip": [
+        "karamel",
+        "boncuk",
+        "pofi"
+      ],
+      "bolumler": [
+        {
+          "tur": "kita",
+          "sahne": "sehir",
+          "satirlar": [
+            "Araba gider yolda",
+            "Tren raylar üstünde",
+            "Gemi yüzer denizde",
+            "Uçak uçar gökyüzünde"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "disko",
+          "satirlar": [
+            "Nereye gidelim, söyle",
+            "Uzağa mı, yakına mı",
+            "Nereye gidelim, söyle",
+            "Denize mi, parka mı"
+          ]
+        },
+        {
+          "tur": "kita",
+          "sahne": "cayir",
+          "satirlar": [
+            "Kollarını aç, uçak ol",
+            "Uç uç, buluta dokun",
+            "Şimdi tren gibi yürü",
+            "Çuf çuf çuf, dumanı bol"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "disko",
+          "satirlar": [
+            "Nereye gidelim, söyle",
+            "Uzağa mı, yakına mı",
+            "Nereye gidelim, söyle",
+            "Denize mi, parka mı"
+          ]
+        }
+      ]
+    },
+    {
+      "ad": "Hoşça Kal Şehir",
+      "bpm": 92,
+      "ton": "F major",
+      "sure": 102,
+      "tarz": "Turkish children's song, warm gentle evening song, soft acoustic guitar, music box, light percussion, cozy, simple catchy melody",
+      "bas": "karamel",
+      "ekip": [
+        "boncuk",
+        "pofi",
+        "vakvak"
+      ],
+      "bolumler": [
+        {
+          "tur": "kita",
+          "sahne": "cayir",
+          "satirlar": [
+            "Parka vardık sonunda",
+            "Güneş gülümser bize",
+            "Karamel topu attı",
+            "Boncuk koştu peşine"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "cayir",
+          "satirlar": [
+            "Ne güzel bir gündü bugün",
+            "El ele gezdik biz",
+            "Hoşça kal şehir, hoşça kal",
+            "Yarın yine geliriz"
+          ]
+        },
+        {
+          "tur": "kita",
+          "sahne": "gece",
+          "satirlar": [
+            "Işıklar yandı bir bir",
+            "Akşam oldu, dönelim",
+            "Otobüs bizi bekliyor",
+            "El sallayıp binelim"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "cayir",
+          "satirlar": [
+            "Ne güzel bir gündü bugün",
+            "El ele gezdik biz",
+            "Hoşça kal şehir, hoşça kal",
+            "Yarın yine geliriz"
+          ]
+        }
+      ]
+    }
+  ]
+}

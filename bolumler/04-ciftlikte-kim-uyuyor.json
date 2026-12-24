@@ -1,0 +1,240 @@
+{
+  "kimlik": "04-ciftlikte-kim-uyuyor",
+  "baslik": "Çiftlikte Kim Uyuyor?",
+  "kapak_yazi": "KİM UYUYOR",
+  "kapak_sahne": "ciftlik",
+  "kapak_nesneler": [
+    "sut",
+    "gunes"
+  ],
+  "aciklama": "Çiftlikte herkes uyandı ama biri eksik: Koyun Bulut hâlâ uyuyor. Arkadaşları onu kendi sesleriyle uyandırıyor ve birlikte süt dağıtıyor.",
+  "etiketler": [
+    "hayvan sesleri şarkısı",
+    "çiftlik şarkısı",
+    "hayvanlar",
+    "sayı sayma şarkısı",
+    "sabah şarkısı"
+  ],
+  "sarkilar": [
+    {
+      "ad": "Çiftlikte Sabah",
+      "bpm": 116,
+      "ton": "G major",
+      "sure": 82,
+      "tarz": "Turkish children's song, cheerful country nursery rhyme, banjo, fiddle, acoustic guitar, light drums, simple catchy melody",
+      "bas": "minnos",
+      "ekip": [
+        "karamel",
+        "vakvak"
+      ],
+      "bolumler": [
+        {
+          "tur": "kita",
+          "sahne": "ciftlik",
+          "satirlar": [
+            "Çiftliğe sabah geldi",
+            "Minnoş uyandı erkenden",
+            "Karamel kuyruk salladı",
+            "Vakvak çıktı dereden"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "ciftlik",
+          "satirlar": [
+            "Günaydın çiftlik, günaydın",
+            "Herkes burada mı bugün",
+            "Günaydın çiftlik, günaydın",
+            "Bir eksik var, düşünün"
+          ]
+        },
+        {
+          "tur": "kita",
+          "sahne": "ciftlik",
+          "satirlar": [
+            "Bulut nerede, gördün mü",
+            "Samanların üstünde",
+            "Hâlâ mışıl mışıl uyur",
+            "Yünden yorgan içinde"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "ciftlik",
+          "satirlar": [
+            "Günaydın çiftlik, günaydın",
+            "Herkes burada mı bugün",
+            "Günaydın çiftlik, günaydın",
+            "Bir eksik var, düşünün"
+          ]
+        }
+      ]
+    },
+    {
+      "ad": "Kim Ne Der",
+      "bpm": 120,
+      "ton": "C major",
+      "sure": 80,
+      "tarz": "Turkish children's song, funny animal sounds song, tuba, xylophone, kazoo, claps, comic, bouncy, simple catchy melody",
+      "bas": "karamel",
+      "ekip": [
+        "minnos",
+        "vakvak",
+        "boncuk"
+      ],
+      "bolumler": [
+        {
+          "tur": "kita",
+          "sahne": "ciftlik",
+          "satirlar": [
+            "İnek der ki mö mö mö",
+            "Köpek der ki hav hav hav",
+            "Ördek der ki vak vak vak",
+            "Kedi der ki miyav miyav"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "disko",
+          "satirlar": [
+            "Uyan Bulut, uyan artık",
+            "Şarkımızı duydun mu",
+            "Uyan Bulut, uyan artık",
+            "Rüyan güzel oldu mu"
+          ]
+        },
+        {
+          "tur": "kita",
+          "sahne": "ciftlik",
+          "satirlar": [
+            "Kurbağa der vırak vırak",
+            "Koyun der ki me me me",
+            "Ayı der ki hım hım hım",
+            "Hep birlikte söyle yine"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "disko",
+          "satirlar": [
+            "Uyan Bulut, uyan artık",
+            "Şarkımızı duydun mu",
+            "Uyan Bulut, uyan artık",
+            "Rüyan güzel oldu mu"
+          ]
+        }
+      ]
+    },
+    {
+      "ad": "Süt Sayalım",
+      "bpm": 106,
+      "ton": "F major",
+      "sure": 86,
+      "tarz": "Turkish children's song, happy counting song, accordion, acoustic guitar, glockenspiel, claps, light drums, simple catchy melody",
+      "bas": "minnos",
+      "ekip": [
+        "pofi",
+        "tonton",
+        "vakvak"
+      ],
+      "say": "sut",
+      "bolumler": [
+        {
+          "tur": "kita",
+          "sahne": "ciftlik",
+          "satirlar": [
+            "Bir şişe süt Pofi'ye",
+            "İki şişe Tonton'a",
+            "Üç şişe süt Boncuk'a",
+            "Afiyet olsun sana"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "ciftlik",
+          "satirlar": [
+            "Bir, iki, üç, dört, beş, altı",
+            "Şişeler sıralandı",
+            "Bir, iki, üç, dört, beş, altı",
+            "Herkese süt dağıldı"
+          ]
+        },
+        {
+          "tur": "kita",
+          "sahne": "ciftlik",
+          "satirlar": [
+            "Dört şişe süt Vakvak'a",
+            "Beş şişe de Zıpzıp'a",
+            "Altı şişe Bulut'a",
+            "Teşekkürler Minnoş'a"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "ciftlik",
+          "satirlar": [
+            "Bir, iki, üç, dört, beş, altı",
+            "Şişeler sıralandı",
+            "Bir, iki, üç, dört, beş, altı",
+            "Herkese süt dağıldı"
+          ]
+        }
+      ]
+    },
+    {
+      "ad": "Bulut Uyandı",
+      "bpm": 112,
+      "ton": "D major",
+      "sure": 84,
+      "tarz": "Turkish children's song, upbeat stretching and dancing song, funky bass, ukulele, brass, hand claps, happy, simple catchy melody",
+      "bas": "bulut",
+      "ekip": [
+        "minnos",
+        "karamel",
+        "vakvak"
+      ],
+      "bolumler": [
+        {
+          "tur": "kita",
+          "sahne": "ciftlik",
+          "satirlar": [
+            "Esnedi, gözünü açtı",
+            "Bulut en son uyandı",
+            "Dostlarını görünce",
+            "Sevinçten zıp zıp zıpladı"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "disko",
+          "satirlar": [
+            "Gerin gerin, kollar yukarı",
+            "Ellerini çırp, haydi",
+            "Dön bir kere, sonra otur",
+            "Güzel bir gün başladı şimdi"
+          ]
+        },
+        {
+          "tur": "kita",
+          "sahne": "cayir",
+          "satirlar": [
+            "Erken yatan erken kalkar",
+            "Bunu öğrendi bugün",
+            "Oyun için vakit var",
+            "Bizimle oynadı bütün gün"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "disko",
+          "satirlar": [
+            "Gerin gerin, kollar yukarı",
+            "Ellerini çırp, haydi",
+            "Dön bir kere, sonra otur",
+            "Güzel bir gün başladı şimdi"
+          ]
+        }
+      ]
+    }
+  ]
+}

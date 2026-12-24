@@ -1,0 +1,245 @@
+{
+ "kimlik": "07-dinozorlar",
+ "baslik": "Dinozor Şarkısı: Yumurtadan Kim Çıktı?",
+ "kapak_yazi": "DİNOZOR",
+ "kapak_sahne": "cayir",
+ "kapak_nesneler": [
+  "dino",
+  "yumurta"
+ ],
+ "aciklama": "Pofi dinozor kitabını açınca macera başlıyor! Uzun boyunlu dinozorla uzanıyor, otların arasındaki yumurtaları sayıyor ve yavruları annelerine kavuşturuyor. Çocuklar dinozorların yumurtadan çıktığını, kiminin ot yediğini, kiminin hızla koştuğunu öğreniyor.",
+ "etiketler": [
+  "dinozor şarkısı",
+  "dinozorlar",
+  "dinozor çizgi film",
+  "dinozor yumurtası",
+  "sayı sayma"
+ ],
+ "nesneler": {
+  "dino": "🦕",
+  "yumurta": "🥚",
+  "yapra": "🌿",
+  "tavu": "🐔",
+  "yavru": "🦕",
+  "ayağ": "🐾",
+  "koşar": "🦖"
+ },
+ "sarkilar": [
+  {
+   "ad": "Dino Dino Dinozor",
+   "bpm": 112,
+   "ton": "C major",
+   "sure": 81,
+   "tarz": "Turkish children's song, bouncy playful dinosaur march, tuba, marimba, claps, light drums, clear vocals, simple catchy melody",
+   "bas": "pofi",
+   "ekip": [
+    "zipzip",
+    "tonton"
+   ],
+   "bolumler": [
+    {
+     "tur": "kita",
+     "sahne": "oda",
+     "satirlar": [
+      "Kitabımı açtım, baktım",
+      "Bir dinozor bana güldü",
+      "Çok çok eski zamanlarda",
+      "Dünya onlarla doluydu"
+     ]
+    },
+    {
+     "tur": "nakarat",
+     "sahne": "cayir",
+     "satirlar": [
+      "Dino dino dinozor",
+      "Güm güm güm yürüyor",
+      "Kuyruğunu sallıyor",
+      "Bize selam veriyor"
+     ]
+    },
+    {
+     "tur": "kita",
+     "sahne": "cayir",
+     "satirlar": [
+      "Kimi büyük, ev kadar",
+      "Kimi küçük, tavuk kadar",
+      "Kimi otlar, yaprak yer",
+      "Kimi koşar, hızlı gider"
+     ]
+    },
+    {
+     "tur": "nakarat",
+     "sahne": "cayir",
+     "satirlar": [
+      "Dino dino dinozor",
+      "Güm güm güm yürüyor",
+      "Kuyruğunu sallıyor",
+      "Bize selam veriyor"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Upuzun Boyunlu Dino",
+   "bpm": 104,
+   "ton": "G major",
+   "sure": 86,
+   "tarz": "Turkish children's song, cheerful acoustic folk pop, ukulele, whistling, shaker, clear vocals, simple catchy melody",
+   "bas": "tonton",
+   "ekip": [
+    "pofi",
+    "vakvak"
+   ],
+   "bolumler": [
+    {
+     "tur": "kita",
+     "sahne": "bahce",
+     "satirlar": [
+      "Boynu uzun, upuzun",
+      "Ağaçlara yetişir",
+      "Taze yeşil yaprakları",
+      "Çıtır çıtır bitirir"
+     ]
+    },
+    {
+     "tur": "nakarat",
+     "sahne": "bahce",
+     "satirlar": [
+      "Uzan uzan yukarı",
+      "Kaldır iki kolunu",
+      "Uzan uzan yukarı",
+      "Yakala bulutları"
+     ]
+    },
+    {
+     "tur": "kita",
+     "sahne": "cayir",
+     "satirlar": [
+      "Dört ayağı kocaman",
+      "Adım atar, yer sallanır",
+      "Kimseyi incitmez ama",
+      "Arkadaşça davranır"
+     ]
+    },
+    {
+     "tur": "nakarat",
+     "sahne": "bahce",
+     "satirlar": [
+      "Uzan uzan yukarı",
+      "Kaldır iki kolunu",
+      "Uzan uzan yukarı",
+      "Yakala bulutları"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Tık Tık Yumurta",
+   "bpm": 110,
+   "ton": "F major",
+   "sure": 82,
+   "tarz": "Turkish children's song, happy counting sing-along, xylophone, accordion, wood block, claps, clear vocals, simple catchy melody",
+   "bas": "zipzip",
+   "ekip": [
+    "pofi",
+    "karamel"
+   ],
+   "say": "yumurta",
+   "bolumler": [
+    {
+     "tur": "kita",
+     "sahne": "cayir",
+     "satirlar": [
+      "Bir yumurta bulduk otlarda",
+      "İki yumurta, üç yumurta",
+      "Tık tık tık, ses geliyor",
+      "Kim var acaba burada"
+     ]
+    },
+    {
+     "tur": "nakarat",
+     "sahne": "disko",
+     "satirlar": [
+      "Çatla çatla yumurta",
+      "Çık dışarı, merhaba",
+      "El çırpalım hep birlikte",
+      "Hoş geldin aramıza"
+     ]
+    },
+    {
+     "tur": "kita",
+     "sahne": "bahce",
+     "satirlar": [
+      "Dört yavru çıktı güneşe",
+      "Beş yavru oldu bak işte",
+      "Kuyruklarını sallayıp",
+      "Koştular annelerine"
+     ]
+    },
+    {
+     "tur": "nakarat",
+     "sahne": "disko",
+     "satirlar": [
+      "Çatla çatla yumurta",
+      "Çık dışarı, merhaba",
+      "El çırpalım hep birlikte",
+      "Hoş geldin aramıza"
+     ]
+    }
+   ]
+  },
+  {
+   "ad": "Uyu Uyu Dinozor",
+   "bpm": 88,
+   "ton": "D major",
+   "sure": 100,
+   "tarz": "Turkish children's song, gentle lullaby, soft piano, music box, warm strings, calm clear vocals, simple melody",
+   "bas": "bulut",
+   "ekip": [
+    "pofi"
+   ],
+   "bolumler": [
+    {
+     "tur": "kita",
+     "sahne": "gece",
+     "satirlar": [
+      "Güneş battı, gün bitti",
+      "Yıldızlar göz kırptı",
+      "Anne dino sessizce",
+      "Yavrusuna sarıldı"
+     ]
+    },
+    {
+     "tur": "nakarat",
+     "sahne": "gece",
+     "satirlar": [
+      "Uyu uyu dinozor",
+      "Ay dede seni izliyor",
+      "Uyu uyu dinozor",
+      "Rüyan seni bekliyor"
+     ]
+    },
+    {
+     "tur": "kita",
+     "sahne": "gece",
+     "satirlar": [
+      "Pofi kapattı kitabı",
+      "Yastığına sokuldu",
+      "Dinozorlar rüyasında",
+      "Onunla oyun kurdu"
+     ]
+    },
+    {
+     "tur": "nakarat",
+     "sahne": "gece",
+     "satirlar": [
+      "Uyu uyu dinozor",
+      "Ay dede seni izliyor",
+      "Uyu uyu dinozor",
+      "Rüyan seni bekliyor"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,237 @@
+{
+  "kimlik": "02-kardan-adam",
+  "baslik": "Pofi ve Kardan Adam",
+  "kapak_yazi": "KAR YAĞDI",
+  "kapak_sahne": "kis",
+  "kapak_nesneler": [
+    "kardanadam",
+    "havuc"
+  ],
+  "aciklama": "Pofi pencereden bakınca her yerin bembeyaz olduğunu görüyor. Arkadaşlarıyla kat kat giyinip bahçeye çıkıyor ve kocaman bir kardan adam yapıyor.",
+  "etiketler": [
+    "kar şarkısı",
+    "kardan adam şarkısı",
+    "kış şarkısı",
+    "giyinme şarkısı",
+    "ninni"
+  ],
+  "sarkilar": [
+    {
+      "ad": "Kar Yağıyor",
+      "bpm": 116,
+      "ton": "D major",
+      "sure": 82,
+      "tarz": "Turkish children's song, magical and cheerful winter nursery rhyme, sleigh bells, glockenspiel, pizzicato strings, ukulele, light drums, simple catchy melody",
+      "bas": "pofi",
+      "ekip": [
+        "tonton",
+        "bulut"
+      ],
+      "bolumler": [
+        {
+          "tur": "kita",
+          "sahne": "oda",
+          "satirlar": [
+            "Pofi baktı pencereden",
+            "Bembeyaz olmuş her yer",
+            "Kar taneleri gökten",
+            "Usul usul yere iner"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "kis",
+          "satirlar": [
+            "Kar yağıyor, kar yağıyor",
+            "Her yer oldu bembeyaz",
+            "Kar yağıyor, kar yağıyor",
+            "Gel oynayalım biraz"
+          ]
+        },
+        {
+          "tur": "kita",
+          "sahne": "kis",
+          "satirlar": [
+            "Elini uzat, tut karı",
+            "Eriyor avucunda",
+            "Zıpla zıpla, hop hop hop",
+            "Ayak izin arkanda"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "kis",
+          "satirlar": [
+            "Kar yağıyor, kar yağıyor",
+            "Her yer oldu bembeyaz",
+            "Kar yağıyor, kar yağıyor",
+            "Gel oynayalım biraz"
+          ]
+        }
+      ]
+    },
+    {
+      "ad": "Kat Kat Giyin",
+      "bpm": 124,
+      "ton": "G major",
+      "sure": 80,
+      "tarz": "Turkish children's song, funny bouncy dressing-up song, tuba, clarinet, xylophone, hand claps, playful, simple catchy melody",
+      "bas": "tonton",
+      "ekip": [
+        "pofi",
+        "boncuk"
+      ],
+      "bolumler": [
+        {
+          "tur": "kita",
+          "sahne": "oda",
+          "satirlar": [
+            "Atkını sar boynuna",
+            "Bereni tak başına",
+            "Eldivenler nerede",
+            "Hemen geçir eline"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "disko",
+          "satirlar": [
+            "Kat kat giyin, kat kat giyin",
+            "Üşümesin ellerin",
+            "Kat kat giyin, kat kat giyin",
+            "Sıcacık olsun her yerin"
+          ]
+        },
+        {
+          "tur": "kita",
+          "sahne": "oda",
+          "satirlar": [
+            "Montunu giy, düğmesini",
+            "Birer birer ilikle",
+            "Çizmelerin hazır mı",
+            "Haydi bahçeye bizimle"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "disko",
+          "satirlar": [
+            "Kat kat giyin, kat kat giyin",
+            "Üşümesin ellerin",
+            "Kat kat giyin, kat kat giyin",
+            "Sıcacık olsun her yerin"
+          ]
+        }
+      ]
+    },
+    {
+      "ad": "Kardan Adam",
+      "bpm": 108,
+      "ton": "C major",
+      "sure": 84,
+      "tarz": "Turkish children's song, happy sing-along, accordion, acoustic guitar, sleigh bells, claps, light drums, simple catchy melody",
+      "bas": "pofi",
+      "ekip": [
+        "tonton",
+        "bulut",
+        "boncuk"
+      ],
+      "bolumler": [
+        {
+          "tur": "kita",
+          "sahne": "kis",
+          "satirlar": [
+            "Yuvarla karı, yuvarla",
+            "Kocaman bir top oldu",
+            "Bir küçük top da üstüne",
+            "Kardan adamım oldu"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "kis",
+          "satirlar": [
+            "Kardan adam, kardan adam",
+            "Burnun havuç, ne güzel",
+            "Kardan adam, kardan adam",
+            "Bizimle oynamaya gel"
+          ]
+        },
+        {
+          "tur": "kita",
+          "sahne": "kis",
+          "satirlar": [
+            "Havuç burnunu takalım",
+            "Atkısı kırmızı olsun",
+            "El ele tutup dönelim",
+            "Etrafı neşe dolsun"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "kis",
+          "satirlar": [
+            "Kardan adam, kardan adam",
+            "Burnun havuç, ne güzel",
+            "Kardan adam, kardan adam",
+            "Bizimle oynamaya gel"
+          ]
+        }
+      ]
+    },
+    {
+      "ad": "Sıcacık Süt",
+      "bpm": 80,
+      "ton": "F major",
+      "sure": 118,
+      "tarz": "gentle Turkish children's song, lullaby, soft warm female vocal, music box, soft piano, light strings, slow, calm, tender",
+      "bas": "tonton",
+      "ekip": [
+        "pofi",
+        "bulut"
+      ],
+      "bolumler": [
+        {
+          "tur": "kita",
+          "sahne": "oda",
+          "satirlar": [
+            "Akşam oldu, eve döndük",
+            "Sütümüz sıcacıktı",
+            "Kardan adam pencereden",
+            "Gülüp bize el salladı"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "gece",
+          "satirlar": [
+            "İyi uykular, kar tanesi",
+            "Usul usul yağ gece",
+            "İyi uykular, kardan adam",
+            "Buluşuruz gün gelince"
+          ]
+        },
+        {
+          "tur": "kita",
+          "sahne": "gece",
+          "satirlar": [
+            "Kar örttü bütün dağları",
+            "Battaniyem yumuşacık",
+            "Pofi kapattı gözünü",
+            "Rüyası beyaz, sıcacık"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "gece",
+          "satirlar": [
+            "İyi uykular, kar tanesi",
+            "Usul usul yağ gece",
+            "İyi uykular, kardan adam",
+            "Buluşuruz gün gelince"
+          ]
+        }
+      ]
+    }
+  ]
+}

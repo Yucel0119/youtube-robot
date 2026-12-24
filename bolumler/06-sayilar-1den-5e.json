@@ -1,0 +1,244 @@
+{
+  "kimlik": "06-sayilar-1den-5e",
+  "baslik": "Sayılar Şarkısı: 1'den 5'e Sayalım",
+  "kapak_yazi": "1 2 3 4 5",
+  "kapak_sahne": "cayir",
+  "kapak_nesneler": [
+    "pasta",
+    "balon"
+  ],
+  "aciklama": "Kedi Boncuk 5 yaşına giriyor! Pofi ve arkadaşları doğum günü partisini hazırlarken 1'den 5'e kadar sayıyor, parmaklarını açıyor, zıplayarak sayıyor ve pastadaki mumları 5'ten geriye sayarak üflüyor.",
+  "etiketler": [
+    "sayılar şarkısı",
+    "sayıları öğreniyorum",
+    "1'den 5'e kadar sayma",
+    "sayı sayma şarkısı",
+    "rakamlar",
+    "parmak sayma",
+    "doğum günü şarkısı"
+  ],
+  "sarkilar": [
+    {
+      "ad": "Bir Pasta İki Balon",
+      "bpm": 108,
+      "ton": "F major",
+      "sure": 84,
+      "tarz": "Turkish children's song, happy counting sing-along, accordion, acoustic guitar, glockenspiel, claps, light drums, clear vocals, simple catchy melody",
+      "bas": "pofi",
+      "ekip": [
+        "tonton",
+        "vakvak"
+      ],
+      "say": "mum",
+      "bolumler": [
+        {
+          "tur": "kita",
+          "sahne": "oda",
+          "satirlar": [
+            "Bir pasta yaptık, kocaman",
+            "İki balon şişirdik",
+            "Üç çiçek topladık kırdan",
+            "Dört hediye getirdik"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "disko",
+          "satirlar": [
+            "Bir, iki, üç, dört, beş",
+            "Boncuk bugün beş yaşında",
+            "Bir, iki, üç, dört, beş",
+            "Beş mum yanar pastasında"
+          ]
+        },
+        {
+          "tur": "kita",
+          "sahne": "bahce",
+          "satirlar": [
+            "Bir arı vızıldıyor",
+            "İki kuş dalda öter",
+            "Üç elma, dört çilek var",
+            "Beş havuç bize yeter"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "disko",
+          "satirlar": [
+            "Bir, iki, üç, dört, beş",
+            "Boncuk bugün beş yaşında",
+            "Bir, iki, üç, dört, beş",
+            "Beş mum yanar pastasında"
+          ]
+        }
+      ]
+    },
+    {
+      "ad": "Beş Parmağım Var",
+      "bpm": 116,
+      "ton": "G major",
+      "sure": 80,
+      "tarz": "Turkish children's song, playful finger counting song, ukulele, xylophone, finger snaps, soft bass, light drums, clear vocals, simple catchy melody",
+      "bas": "tonton",
+      "ekip": [
+        "boncuk",
+        "pofi"
+      ],
+      "say": "parmak",
+      "bolumler": [
+        {
+          "tur": "kita",
+          "sahne": "oda",
+          "satirlar": [
+            "Elini aç, bana göster",
+            "Kaç parmağın var, sayalım",
+            "Bir, iki, üç, dört, beş tane",
+            "Haydi baştan başlayalım"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "disko",
+          "satirlar": [
+            "Bir parmak, iki parmak",
+            "Üç parmak, dört parmak",
+            "Beş parmak açıldı bak",
+            "Ne güzeldir el sallamak"
+          ]
+        },
+        {
+          "tur": "kita",
+          "sahne": "cayir",
+          "satirlar": [
+            "Bir parmak burnuma değdi",
+            "İki parmak tavşan oldu",
+            "Üç parmak havaya kalktı",
+            "Dört, beş derken elim doldu"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "disko",
+          "satirlar": [
+            "Bir parmak, iki parmak",
+            "Üç parmak, dört parmak",
+            "Beş parmak açıldı bak",
+            "Ne güzeldir el sallamak"
+          ]
+        }
+      ]
+    },
+    {
+      "ad": "Say ve Zıpla",
+      "bpm": 124,
+      "ton": "A major",
+      "sure": 78,
+      "tarz": "Turkish children's song, energetic dance-along counting song, bouncy bass, marimba, hand claps, upbeat drums, clear vocals, simple catchy melody",
+      "bas": "vakvak",
+      "ekip": [
+        "pofi",
+        "boncuk",
+        "tonton"
+      ],
+      "say": "yildiz",
+      "bolumler": [
+        {
+          "tur": "kita",
+          "sahne": "cayir",
+          "satirlar": [
+            "Bir kere zıpla bakalım",
+            "İki kere el çırpalım",
+            "Üç kere sağa sallan",
+            "Dört kere koşup duralım"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "disko",
+          "satirlar": [
+            "Bir, iki, üç, dört, beş",
+            "Beş adım attık ileri",
+            "Bir, iki, üç, dört, beş",
+            "Beş adım da döndük geri"
+          ]
+        },
+        {
+          "tur": "kita",
+          "sahne": "ciftlik",
+          "satirlar": [
+            "Bir ördek suya daldı",
+            "İki tavşan zıpladı",
+            "Üç kedi uykudaydı",
+            "Dört ayı bal topladı"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "disko",
+          "satirlar": [
+            "Bir, iki, üç, dört, beş",
+            "Beş adım attık ileri",
+            "Bir, iki, üç, dört, beş",
+            "Beş adım da döndük geri"
+          ]
+        }
+      ]
+    },
+    {
+      "ad": "Beş Mum",
+      "bpm": 104,
+      "ton": "C major",
+      "sure": 88,
+      "tarz": "Turkish children's song, joyful birthday party song, ukulele, brass, glockenspiel, claps, light drums, warm, clear vocals, simple catchy melody",
+      "bas": "boncuk",
+      "ekip": [
+        "pofi",
+        "tonton",
+        "vakvak"
+      ],
+      "say": "mum",
+      "bolumler": [
+        {
+          "tur": "kita",
+          "sahne": "oda",
+          "satirlar": [
+            "Işıklar söndü, hazırım",
+            "Beş mum yandı pastamda",
+            "Derin derin nefes aldım",
+            "Dostlarım hep yanımda"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "disko",
+          "satirlar": [
+            "Beş, dört, üç, iki, bir",
+            "Üfle üfle, söndü mumlar",
+            "Beş, dört, üç, iki, bir",
+            "İyi ki doğdun, alkışlar"
+          ]
+        },
+        {
+          "tur": "kita",
+          "sahne": "oda",
+          "satirlar": [
+            "Bir dilim Pofi'ye verdik",
+            "İki dilim Tonton'a",
+            "Üç dilim de Vakvak aldı",
+            "Dört, beş dilim de sana"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "disko",
+          "satirlar": [
+            "Beş, dört, üç, iki, bir",
+            "Üfle üfle, söndü mumlar",
+            "Beş, dört, üç, iki, bir",
+            "İyi ki doğdun, alkışlar"
+          ]
+        }
+      ]
+    }
+  ]
+}

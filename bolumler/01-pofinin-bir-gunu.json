@@ -1,0 +1,238 @@
+{
+  "kimlik": "01-pofinin-bir-gunu",
+  "baslik": "Pofi'nin Bir Günü",
+  "kapak_yazi": "GÜNAYDIN POFİ",
+  "kapak_sahne": "cayir",
+  "kapak_nesneler": [
+    "gunes",
+    "elma"
+  ],
+  "aciklama": "Tavşan Pofi güneşle birlikte uyanıyor, dişlerini fırçalıyor, arkadaşlarıyla elma topluyor ve gece Ay Dede'ye iyi geceler diyor.",
+  "etiketler": [
+    "günaydın şarkısı",
+    "diş fırçalama şarkısı",
+    "sayı sayma şarkısı",
+    "elma şarkısı",
+    "ninni"
+  ],
+  "sarkilar": [
+    {
+      "ad": "Günaydın Güneş",
+      "bpm": 112,
+      "ton": "C major",
+      "sure": 82,
+      "tarz": "cheerful Turkish children's song, nursery rhyme, playful sing-along, ukulele, glockenspiel, hand claps, soft bass, light drums, happy, simple catchy melody",
+      "bas": "pofi",
+      "ekip": [
+        "boncuk",
+        "tonton"
+      ],
+      "bolumler": [
+        {
+          "tur": "kita",
+          "sahne": "oda",
+          "satirlar": [
+            "Günaydın güneş, günaydın",
+            "Penceremde parladın",
+            "Pofi açtı gözünü",
+            "Yıkadı hemen yüzünü"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "cayir",
+          "satirlar": [
+            "Günaydın, günaydın",
+            "Kuşlar uçuyor",
+            "Günaydın, günaydın",
+            "Çiçek açıyor"
+          ]
+        },
+        {
+          "tur": "kita",
+          "sahne": "oda",
+          "satirlar": [
+            "Kollarını yukarı kaldır",
+            "Parmak ucunda uzan",
+            "Bir sağa bir sola sallan",
+            "Zıp zıp zıplar tavşan"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "cayir",
+          "satirlar": [
+            "Günaydın, günaydın",
+            "Kuşlar uçuyor",
+            "Günaydın, günaydın",
+            "Çiçek açıyor"
+          ]
+        }
+      ]
+    },
+    {
+      "ad": "Fırça Fırça Fırçala",
+      "bpm": 120,
+      "ton": "G major",
+      "sure": 80,
+      "tarz": "bouncy Turkish children's song about brushing teeth, playful, ukulele, xylophone, finger snaps, tuba bass, light drums, funny, simple catchy melody",
+      "bas": "boncuk",
+      "ekip": [
+        "pofi",
+        "vakvak"
+      ],
+      "bolumler": [
+        {
+          "tur": "kita",
+          "sahne": "banyo",
+          "satirlar": [
+            "Fırçam elimde hazır",
+            "Macun üstünde durur",
+            "Yukarı aşağı fırçala",
+            "Dişler pırıl pırıl olur"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "disko",
+          "satirlar": [
+            "Fırça fırça fırçala",
+            "Üstü altı fırçala",
+            "Köpük köpük baloncuk",
+            "Gülüyor bütün çocuk"
+          ]
+        },
+        {
+          "tur": "kita",
+          "sahne": "banyo",
+          "satirlar": [
+            "Sabah kalkınca bir kere",
+            "Gece yatmadan bir daha",
+            "Suyla çalkala ağzını",
+            "Dişlerin parlar sabaha"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "disko",
+          "satirlar": [
+            "Fırça fırça fırçala",
+            "Üstü altı fırçala",
+            "Köpük köpük baloncuk",
+            "Gülüyor bütün çocuk"
+          ]
+        }
+      ]
+    },
+    {
+      "ad": "Elma Sayalım",
+      "bpm": 108,
+      "ton": "F major",
+      "sure": 84,
+      "tarz": "happy Turkish children's counting song, sing-along, acoustic guitar, accordion, glockenspiel, claps, light drums, sunny, simple catchy melody",
+      "bas": "tonton",
+      "ekip": [
+        "pofi",
+        "boncuk",
+        "vakvak"
+      ],
+      "say": "elma",
+      "bolumler": [
+        {
+          "tur": "kita",
+          "sahne": "bahce",
+          "satirlar": [
+            "Bir elma düştü daldan",
+            "Tonton koydu sepete",
+            "İki elma, üç elma",
+            "Haydi koşun bahçeye"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "bahce",
+          "satirlar": [
+            "Bir, iki, üç, dört, beş",
+            "Gökte parlıyor güneş",
+            "Bir, iki, üç, dört, beş",
+            "Elmalar oldu tam beş"
+          ]
+        },
+        {
+          "tur": "kita",
+          "sahne": "bahce",
+          "satirlar": [
+            "Dört elma, beş elma",
+            "Sepet doldu ne güzel",
+            "Arkadaşınla paylaş",
+            "Paylaşmak çok özel"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "bahce",
+          "satirlar": [
+            "Bir, iki, üç, dört, beş",
+            "Gökte parlıyor güneş",
+            "Bir, iki, üç, dört, beş",
+            "Elmalar oldu tam beş"
+          ]
+        }
+      ]
+    },
+    {
+      "ad": "İyi Geceler Ay Dede",
+      "bpm": 76,
+      "ton": "C major",
+      "sure": 124,
+      "tarz": "gentle Turkish lullaby for children, soft warm female vocal, music box, soft piano, acoustic guitar, light strings, slow, calm, tender, soothing",
+      "bas": "pofi",
+      "ekip": [
+        "tonton",
+        "boncuk"
+      ],
+      "bolumler": [
+        {
+          "tur": "kita",
+          "sahne": "gece",
+          "satirlar": [
+            "Ay dede çıktı gökyüzüne",
+            "Yıldızlar göz kırpar bize",
+            "Pofi sarıldı yastığına",
+            "Uyku geldi gözlerine"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "gece",
+          "satirlar": [
+            "İyi geceler ay dede",
+            "Tatlı rüyalar hepimize",
+            "Kapat gözünü, uyu sen de",
+            "Güneş doğar yine bize"
+          ]
+        },
+        {
+          "tur": "kita",
+          "sahne": "gece",
+          "satirlar": [
+            "Ninni söyler hafif rüzgâr",
+            "Uyur bütün oyuncaklar",
+            "Sessiz sessiz geçer bulut",
+            "Yarın yeni bir oyun var"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "gece",
+          "satirlar": [
+            "İyi geceler ay dede",
+            "Tatlı rüyalar hepimize",
+            "Kapat gözünü, uyu sen de",
+            "Güneş doğar yine bize"
+          ]
+        }
+      ]
+    }
+  ]
+}

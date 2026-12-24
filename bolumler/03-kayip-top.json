@@ -1,0 +1,238 @@
+{
+  "kimlik": "03-kayip-top",
+  "baslik": "Zıpzıp'ın Kayıp Topu",
+  "kapak_yazi": "TOPUM NEREDE",
+  "kapak_sahne": "cayir",
+  "kapak_nesneler": [
+    "top",
+    "kelebek"
+  ],
+  "aciklama": "Zıpzıp'ın yeşil topu kayboluyor. Arkadaşları onunla birlikte renk renk her yere bakıyor, zıplaya zıplaya topu arıyor ve bulunca hep birlikte oynuyor.",
+  "etiketler": [
+    "renkler şarkısı",
+    "renkleri öğreniyorum",
+    "kurbağa şarkısı",
+    "zıplama şarkısı",
+    "paylaşma"
+  ],
+  "sarkilar": [
+    {
+      "ad": "Topum Nerede",
+      "bpm": 118,
+      "ton": "D major",
+      "sure": 82,
+      "tarz": "Turkish children's song, curious playful nursery rhyme, pizzicato strings, ukulele, clarinet, finger snaps, light drums, simple catchy melody",
+      "bas": "zipzip",
+      "ekip": [
+        "pofi",
+        "karamel"
+      ],
+      "bolumler": [
+        {
+          "tur": "kita",
+          "sahne": "cayir",
+          "satirlar": [
+            "Zıpzıp bugün çok üzgün",
+            "Yeşil topu kaybolmuş",
+            "Dostları hemen koşmuş",
+            "Etrafına toplanmış"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "bahce",
+          "satirlar": [
+            "Topum, topum, neredesin",
+            "Ağacın arkasında mı",
+            "Topum, topum, ses versene",
+            "Çiçeklerin arasında mı"
+          ]
+        },
+        {
+          "tur": "kita",
+          "sahne": "cayir",
+          "satirlar": [
+            "Karamel kokladı yeri",
+            "Pofi zıplayıp baktı",
+            "Üzülme sen, Zıpzıp dedi",
+            "Birlikte buluruz haydi"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "bahce",
+          "satirlar": [
+            "Topum, topum, neredesin",
+            "Ağacın arkasında mı",
+            "Topum, topum, ses versene",
+            "Çiçeklerin arasında mı"
+          ]
+        }
+      ]
+    },
+    {
+      "ad": "Renk Renk",
+      "bpm": 104,
+      "ton": "G major",
+      "sure": 86,
+      "tarz": "Turkish children's song, sunny color-learning song, acoustic guitar, glockenspiel, shaker, claps, warm, simple catchy melody",
+      "bas": "pofi",
+      "ekip": [
+        "zipzip",
+        "karamel"
+      ],
+      "bolumler": [
+        {
+          "tur": "kita",
+          "sahne": "bahce",
+          "satirlar": [
+            "Kırmızı elma dalda",
+            "Sarı güneş yukarıda",
+            "Mavi balon havada",
+            "Turuncu havuç tarlada"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "cayir",
+          "satirlar": [
+            "Kırmızı, sarı, mavi",
+            "Renkler ne kadar güzel",
+            "Yeşil topu arıyoruz",
+            "Haydi sen de bizimle gel"
+          ]
+        },
+        {
+          "tur": "kita",
+          "sahne": "cayir",
+          "satirlar": [
+            "Pembe çiçek açılmış",
+            "Mor kelebek konmuş üstüne",
+            "Beyaz bulut gökyüzünde",
+            "Yeşil nerede, söyle"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "cayir",
+          "satirlar": [
+            "Kırmızı, sarı, mavi",
+            "Renkler ne kadar güzel",
+            "Yeşil topu arıyoruz",
+            "Haydi sen de bizimle gel"
+          ]
+        }
+      ]
+    },
+    {
+      "ad": "Zıpla Kurbağa",
+      "bpm": 128,
+      "ton": "A major",
+      "sure": 78,
+      "tarz": "Turkish children's song, energetic dance-along, bouncy bass, marimba, hand claps, whistles, upbeat drums, simple catchy melody",
+      "bas": "zipzip",
+      "ekip": [
+        "vakvak",
+        "pofi",
+        "karamel"
+      ],
+      "bolumler": [
+        {
+          "tur": "kita",
+          "sahne": "cayir",
+          "satirlar": [
+            "Zıpla zıpla, kurbağa",
+            "Bir sağa, bir de sola",
+            "Ellerini çırp şimdi",
+            "Dön etrafında bir daha"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "disko",
+          "satirlar": [
+            "Hop hop hop, zıp zıp zıp",
+            "Yorulmadan oynarız",
+            "Hop hop hop, zıp zıp zıp",
+            "Topu böyle ararız"
+          ]
+        },
+        {
+          "tur": "kita",
+          "sahne": "cayir",
+          "satirlar": [
+            "Kanat çırp da kuş gibi uç",
+            "Parmak ucunda yürü",
+            "Yere çök, sonra zıpla",
+            "Bak, bir şey göründü"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "disko",
+          "satirlar": [
+            "Hop hop hop, zıp zıp zıp",
+            "Yorulmadan oynarız",
+            "Hop hop hop, zıp zıp zıp",
+            "Topu böyle ararız"
+          ]
+        }
+      ]
+    },
+    {
+      "ad": "Buldum Buldum",
+      "bpm": 112,
+      "ton": "C major",
+      "sure": 84,
+      "tarz": "Turkish children's song, joyful celebration, brass, ukulele, claps, light drums, happy group vocals, simple catchy melody",
+      "bas": "zipzip",
+      "ekip": [
+        "pofi",
+        "karamel",
+        "vakvak"
+      ],
+      "bolumler": [
+        {
+          "tur": "kita",
+          "sahne": "cayir",
+          "satirlar": [
+            "Çalının arkasında",
+            "Yeşil bir şey parlıyor",
+            "Minik bir arı üstünde",
+            "Mışıl mışıl uyuyor"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "disko",
+          "satirlar": [
+            "Buldum buldum, topum burada",
+            "Arkadaşlar sayesinde",
+            "Buldum buldum, ne güzel",
+            "Oynayalım hep birlikte"
+          ]
+        },
+        {
+          "tur": "kita",
+          "sahne": "bahce",
+          "satirlar": [
+            "At bana topu, tut hadi",
+            "Sırayla oynar herkes",
+            "Paylaşınca çoğalır",
+            "Oyun da, neşe de, ses de"
+          ]
+        },
+        {
+          "tur": "nakarat",
+          "sahne": "disko",
+          "satirlar": [
+            "Buldum buldum, topum burada",
+            "Arkadaşlar sayesinde",
+            "Buldum buldum, ne güzel",
+            "Oynayalım hep birlikte"
+          ]
+        }
+      ]
+    }
+  ]
+}
