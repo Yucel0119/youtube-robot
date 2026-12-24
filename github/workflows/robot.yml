@@ -1,0 +1,143 @@
+name: YouTube robotu
+
+# Konu vermek: depoda Issues > New issue, başlığa konuyu yaz, gönder. Robot hemen başlar.
+on:
+  issues:
+    types: [opened, reopened]
+  schedule:
+    - cron: "23 12 * * *"        # Her gün 15:23 (Türkiye): sırada bekleyen konu varsa yapılır, yoksa hemen biter.
+  workflow_dispatch:
+    inputs:
+      ne:
+        description: "Ne yapılsın? (kontrol: anahtarları dene, uret: video yap ama yükleme, tam: yap ve yükle)"
+        type: choice
+        default: kontrol
+        options:
+          - kontrol
+          - uret
+          - tam
+      konu:
+        description: "Konu (boş bırakılırsa sıradaki konu, o da yoksa hazır bölüm)"
+        type: string
+        required: false
+
+permissions:
+  contents: write
+  issues: write
+
+# Aynı anda tek video. Araya giren çalışma iptal olsa bile konu Issues listesinde kalır, kaybolmaz.
+concurrency:
+  group: robot-${{ (github.event_name == 'issues' && github.event.issue.user.login != github.repository_owner) && github.run_id || 'sira' }}
+  cancel-in-progress: false
+
+env:
+  NE: ${{ github.event_name == 'workflow_dispatch' && inputs.ne || 'tam' }}
+  ACE_SURUM: dea01b490beb0a58dfd6d4b8d37bfb8392236176
+  PYTHONUNBUFFERED: "1"
+  GITHUB_TOKEN: ${{ github.token }}
+
+jobs:
+  robot:
+    # Herkese açık depoda başkalarının açtığı konular robotu çalıştırmaz.
+    if: github.event_name != 'issues' || github.event.issue.user.login == github.repository_owner
+    # Depo değişkeni MAKINE=self-hosted yapılırsa GitHub'ın sunucusu yerine kendi bilgisayarın kullanılır.
+    runs-on: ${{ vars.MAKINE || 'ubuntu-24.04' }}
+    timeout-minutes: 340
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}        # sırada beklerken yazılan kaydı da görsün
+          clean: ${{ runner.environment == 'github-hosted' }}
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+
+      - name: İşi seç
+        id: is
+        if: env.NE != 'kontrol'
+        env:
+          KONU: ${{ inputs.konu }}
+          YENI_KONU: ${{ github.event.issue.number }}
+          ELLE: ${{ github.event_name == 'workflow_dispatch' && 'elle' || '' }}
+        run: |
+          if [ -n "$KONU" ]; then python -m robot konu "$KONU"; else python -m robot sec $ELLE; fi
+
+      - name: Kurulum
+        if: env.NE == 'kontrol' || steps.is.outputs.var == '1'
+        run: |
+          if [ "$RUNNER_ENVIRONMENT" = "github-hosted" ]; then sudo apt-get update -qq && sudo apt-get install -y -qq libegl1 libgl1; fi
+          pip install -q -r requirements.txt
+
+      - name: Anahtar kontrolü
+        if: env.NE == 'kontrol' || (env.NE == 'tam' && steps.is.outputs.var == '1')
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python -m robot kontrol
+
+      - name: Bölümü yaz
+        id: bolum
+        if: steps.is.outputs.var == '1'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python -m robot yazdir
+
+      - name: Modeller (önbellek)
+        if: steps.bolum.outputs.var == '1'
+        uses: actions/cache@v6
+        with:
+          path: |
+            motor/models
+            ~/.cache/huggingface
+          key: modeller-${{ hashFiles('ayarlar.json', 'kurulum/motor.sh') }}
+
+      - name: Şarkı motoru
+        if: steps.bolum.outputs.var == '1'
+        run: bash kurulum/motor.sh
+
+      - name: Videoyu üret
+        if: steps.bolum.outputs.var == '1'
+        run: python -m robot uret
+
+      - name: YouTube'a yükle
+        if: env.NE == 'tam' && steps.bolum.outputs.var == '1'
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python -m robot yukle
+
+      - name: Sorunu bildir
+        if: (failure() || cancelled()) && env.NE == 'tam' && steps.is.outputs.var == '1'
+        env:
+          SONUC: ${{ job.status }}
+          KAYIT: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: python -m robot bozuldu
+
+      # Deneme videosu ya da yüklenemeyen video çalışmanın sayfasından indirilebilir.
+      - name: Videoyu sakla
+        if: (!cancelled()) && steps.bolum.outputs.var == '1' && (env.NE == 'uret' || failure())
+        uses: actions/upload-artifact@v7
+        with:
+          name: video
+          path: |
+            calisma/son.json
+            calisma/*/kapak.jpg
+            calisma/*/[0-9]*.mp4
+          if-no-files-found: ignore
+          retention-days: 7
+
+      # Hangi videonun yüklendiği depoya yazılır; bu kayıt aynı videonun iki kez çıkmasını önler.
+      - name: Kaydı yaz
+        if: always() && steps.is.outputs.var == '1'
+        run: |
+          git config user.name "youtube-robotu"
+          git config user.email "robot@users.noreply.github.com"
+          git add -A durum.json bolumler
+          git diff --cached --quiet || { git commit -q -m "Robot kaydı"; git pull --rebase; git push; }
