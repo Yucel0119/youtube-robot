@@ -1,0 +1,34 @@
+{
+  "kanal_adi": "Pofi ve Arkadaşları",
+  "baslik_eki": "Çocuk Şarkıları",
+  "kapanis_yazi": "Görüşmek Üzere!",
+  "aciklama_sonu": "Pofi ve arkadaşlarının şarkıları ve çizimleri bu kanal için hazırlandı. Müzik ve vokal yapay zekâ ile üretildi.",
+  "etiketler": [
+    "çocuk şarkıları",
+    "çizgi film",
+    "eğitici çocuk videoları",
+    "okul öncesi",
+    "Pofi ve Arkadaşları"
+  ],
+  "konu": {
+    "gunde_en_fazla": 1,
+    "deneme": 3,
+    "konu_yoksa": "bekle"
+  },
+  "youtube": {
+    "gizlilik": "public",
+    "cocuklara_ozel": true,
+    "yapay_zeka_bildirimi": true,
+    "kategori": "24"
+  },
+  "sarki": {
+    "lm": "acestep-5Hz-lm-0.6B-Q8_0.gguf",
+    "dit": "acestep-v15-turbo-Q4_K_M.gguf",
+    "dinleme_modeli": "small",
+    "deneme": 4,
+    "iyi_puan": 0.85,
+    "en_az_puan": 0.6,
+    "vae_parca": 256,
+    "vae_ortusme": 16
+  }
+}

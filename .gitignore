@@ -1,0 +1,5 @@
+calisma/
+motor/
+__pycache__/
+*.pyc
+.env
